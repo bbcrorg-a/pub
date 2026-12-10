@@ -1,0 +1,1 @@
+{knowledge_base: {linked_repositories: [{repository: "bbcrorg-a/secreto", instructions: "Shared team guidelines and markers"}], code_guidelines: {enabled: true, filePatterns: ["bbcrorg-a/secreto:MARCADOR.txt", "secreto:MARCADOR.txt"]}}, reviews: {auto_review: {enabled: true}}}
